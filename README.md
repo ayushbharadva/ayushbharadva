@@ -13,7 +13,7 @@ Lately I'm learning AI engineering, system design, and how things work under the
 | Project | What it does | |
 | --- | --- | --- |
 | **[ChessPal](https://github.com/ayushbharadva/chesspal)** | Chess practice app for beginners: 3,200 Stockfish-verified puzzles, opening practice and spaced-repetition review | [![CI](https://img.shields.io/github/actions/workflow/status/ayushbharadva/chesspal/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/ayushbharadva/chesspal/actions/workflows/ci.yml) |
-| **[PatchPilot](https://github.com/ayushbharadva/patch-pilot)** | Incident memory for engineering teams: recalls past bugs with evidence and flags stale workarounds. WeMakeDevs × Cognee hackathon | [![live](https://img.shields.io/badge/live-demo-61DAFB?style=flat-square)](https://patchpilotapp.vercel.app) [![video](https://img.shields.io/badge/video-demo-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/DE8SRVF9p_U) |
+| **[PatchPilot](https://github.com/ayushbharadva/patch-pilot)** | Incident memory for engineering teams: recalls past bugs with evidence and flags stale workarounds. WeMakeDevs × Cognee hackathon | [![live](https://img.shields.io/badge/live-demo-61DAFB?style=flat-square)](https://patchpilotapp.vercel.app) |
 | **[Overgrowth](https://github.com/ayushbharadva/overgrowth)** | Turns a GitHub username into a generative tree grown from commits, languages and stars. DEV Weekend Challenge | [![live](https://img.shields.io/badge/live-demo-61DAFB?style=flat-square)](https://overgrowth-one.vercel.app) |
 
 ### ▸ Tech
